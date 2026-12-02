@@ -106,3 +106,4 @@ Python · pandas · NumPy · Matplotlib · Jupyter · regex/NLP básico · API d
 ---
 
 **Luiza Miller** · [LinkedIn](https://linkedin.com/in/luiza-miller) · [GitHub](https://github.com/Luizamiller)
+
